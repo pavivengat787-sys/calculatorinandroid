@@ -28,8 +28,8 @@ Step 7: Save and run the application.
 ```
 /*
 Program to print the text “calculator operation”.
-Developed by: HEMAVARSHINI D
-Registeration Number : 212225220039
+Developed by: PAVITHIRA V
+Registeration Number : 212225040297
 */
 ```
 
